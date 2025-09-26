@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/finance-tracker/static/css/main.9c7a808c.css",
+    "main.js": "/finance-tracker/static/js/main.51abad87.js",
+    "static/js/453.da9f80d6.chunk.js": "/finance-tracker/static/js/453.da9f80d6.chunk.js",
+    "index.html": "/finance-tracker/index.html",
+    "main.9c7a808c.css.map": "/finance-tracker/static/css/main.9c7a808c.css.map",
+    "main.51abad87.js.map": "/finance-tracker/static/js/main.51abad87.js.map",
+    "453.da9f80d6.chunk.js.map": "/finance-tracker/static/js/453.da9f80d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c7a808c.css",
+    "static/js/main.51abad87.js"
+  ]
+}
